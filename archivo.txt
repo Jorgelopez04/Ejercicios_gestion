@@ -1,3 +1,7 @@
 primer archivo
 segunda actualizacion 
+<<<<<<< HEAD
 se modifica la rama main 
+=======
+se hacen cambios en la rama rama
+>>>>>>> rama
